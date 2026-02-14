@@ -178,7 +178,7 @@ span{
     content: "";
     position: absolute;
     inset: 0;
-    background-image: url("asset/download.jpg");
+    background-image: url("asset/bg5.jpg");
     background-size: cover;
     background-position: center;
     filter: blur(8px);
@@ -195,13 +195,19 @@ span{
 @keyframes change{
 
     0%{
-        background-image: url("asset/download\ \(56\).jpg");
+        background-image: url("asset/bg1.jpg");
+    }
+    25%{
+        background-image: url("asset/bg2.jpg");
     }
     50%{
-        background-image: url("asset/Black\ and\ White\ PC\ Wallpaper\ 4K.jpg");
+        background-image: url("asset/bg3.jpg");
+    }
+    75%{
+        background-image: url("asset/bg4.jpg");
     }
     100%{
-        background-image: url("asset/download.jpg");
+        background-image: url("asset/bg5.jpg");
     }
 }
 

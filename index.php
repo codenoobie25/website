@@ -21,8 +21,8 @@
             </label>
 
             <nav class="navbar">
-                <a href="#" class="active">Home</a>
-                <a href="#" >About Me</a>
+                <a href="index.php" class="active">Home</a>
+                <a href="php/AboutMe.php" >About Me</a>
                 <a href="#" >Interests</a>
                 <a href="#" >Projects</a>
                 <a href="#" >Gallery</a>
@@ -44,8 +44,7 @@
         </div>
             </div>
         </section>
-    
-
     </div>
+    
 </body>
 </html>
